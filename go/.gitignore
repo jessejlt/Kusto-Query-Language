@@ -1,0 +1,12 @@
+# ANTLR temp / regenerated artifacts not committed
+/_tmp_grammar/
+/kqlparser/_tmp_grammar/
+/antlr-*.jar
+# If later you choose to exclude generated sources, uncomment:
+#/kqlparser/*.go
+# Always exclude transient metadata
+/kqlparser/*.interp
+/kqlparser/*.tokens
+/kqlparser/SANITIZED_Kql.g4
+# KqlGo experimental variant (removed)
+/grammar/KqlGo.g4
